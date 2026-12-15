@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="LoopLab — a browser game that teaches 9–13s to write real Sonic Pi code by making dance music, and to debug it by ear." />
     <meta property="og:title" content="LoopLab — HeutaLab" />
-    <meta property="og:description" content="Learn to code music, then DJ the club. Six levels of Sonic Pi, six dance tracks to fix by ear, and code that pastes straight into the real thing." />
+    <meta property="og:description" content="Learn to code music, then DJ the club. Six levels of Sonic Pi, eight dance tracks to fix by ear, then a track of your own in the real thing." />
     <meta property="og:image" content="https://heutalab.com/assets/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://heutalab.com/looplab/" />
@@ -92,8 +92,9 @@
           set the child performs themselves &mdash; and the code they wrote to get there pastes
           straight into free Sonic Pi and runs.</p>
 
-          <p>It opens in a browser tab. No install, no admin ticket, no account. Names and stars stay
-          on the device they were typed into.</p>
+          <p>It opens in a browser tab. No install, no admin ticket, no pupil accounts. A class signs
+          in with a code word you write on the board, and their work follows them to any device. A
+          child who plays without a class keeps everything on the device they typed it into.</p>
 
           <p class="about-actions">
             <a class="button button-primary" href="https://looplab.heutalab.com">Open LoopLab</a>
@@ -251,6 +252,13 @@
           the on-ramp, not the destination. A class can spend two lessons in the browser and arrive at
           Sonic Pi already knowing what <code>live_loop</code> does and why <code>sleep</code> matters.</p>
 
+          <p>The last stage, <strong>Own Tracks</strong>, goes there for them. It opens once a child
+          has a medal on every Club record (or earlier, if you switch it on for the class). They write
+          a track of their own in the real Sonic Pi, shown right in the page, and save it. They copy a
+          ready-made prompt into Gemini and paste its feedback back. Then they decide what to change
+          and say why, and remix it. Gemini has never heard the track and LoopLab says so: the child
+          is the artist, and the decision is theirs.</p>
+
           <p>If you want somewhere to take them next, the
           <a href="/coding/#coding-music-with-sonic-pi-a-6-8-part-scheme">six-to-eight part Sonic Pi
           scheme of work</a> in the library picks up roughly where LoopLab leaves off &mdash; synths and
@@ -304,19 +312,54 @@
             a folder.</li>
           </ul>
 
-          <p class="flash-note"><strong>Worth knowing before the lesson:</strong> progress is saved in
-          the browser on that device. A locked-down browser that blocks site storage, or a nightly wipe
-          of the machines, will take the stars with it &mdash; the game warns the child when it cannot
-          save. Try it on one of your own school machines before you book the ICT suite.</p>
+          <p class="flash-note"><strong>Worth knowing before the lesson:</strong> without a class,
+          progress is saved in the browser on that device only. A locked-down browser that blocks site
+          storage, or a nightly wipe of the machines, will take the stars with it &mdash; the game
+          warns the child when it cannot save. Signed in with a class, the work is kept on
+          LoopLab&rsquo;s class server as well, so a wiped machine loses nothing. Either way, try it on
+          one of your own school machines before you book the ICT suite.</p>
 
           <!-- PLACEHOLDER — example certificate. -->
           <div class="img-missing">Example of the finished-work summary to come.</div>
 
-          <h2>What is on the device, and what is not</h2>
+          <h2>Classes, and the teacher pages</h2>
 
-          <p>First name only, stored on the device, never sent anywhere. No accounts, no email, no
-          class list to upload, nothing recorded. There is no server holding children's work because
-          there is no server: the whole game is the page you have open.</p>
+          <p>Set up a class on the teacher pages, at
+          <a href="https://looplab.heutalab.com/teacher">looplab.heutalab.com/teacher</a>: a class
+          name, a code word, and a list of first names. A child picks their class, types the code
+          word and taps their name. From then on:</p>
+
+          <ul>
+            <li><strong>A score out of 500</strong> &mdash; 180 for Studio stars, 240 for Club medals
+            and 80 for Own Tracks &mdash; and <strong>eight certificates</strong>, one for each Studio
+            level, one for the Club and one for Own Tracks.</li>
+            <li><strong>Progress for the whole class at a glance:</strong> who is on which level,
+            stars, medals, minutes, tries and wrong tries, and every track they have made, with
+            Gemini&rsquo;s feedback and what they decided to do about it.</li>
+            <li><strong>Nine success criteria</strong>, from <code>play</code> and <code>sleep</code>
+            to using feedback to improve a track. LoopLab suggests a mark for each child from their
+            work; you choose the mark, and add a private note if you want one.</li>
+            <li><strong>Up to twelve classes</strong> of up to sixty names, behind one teacher
+            password.</li>
+          </ul>
+
+          <h2>What is stored, and where</h2>
+
+          <p><strong>Without a class:</strong> a first name only, stored on the device and never sent
+          anywhere. No accounts, no email, nothing recorded.</p>
+
+          <p><strong>With a class:</strong> the class name and code word, first names (with a
+          last-name initial where two match), and the child&rsquo;s LoopLab work &mdash; stars,
+          medals, time spent, tries, their own tracks and the feedback they paste back &mdash; are
+          kept on LoopLab&rsquo;s own server, with your marks and notes. No surnames, emails, ages,
+          photos or pupil passwords. You can clear one child&rsquo;s work, or delete a class and
+          everything in it.</p>
+
+          <p><strong>Own Tracks</strong> shows the real Sonic Pi from
+          <a href="https://sonic-pi.net/code.html">sonic-pi.net</a> in a frame, and links out to
+          <a href="https://gemini.google.com">Gemini</a>; a school filter has to allow both. Nothing
+          typed into either reaches LoopLab until the child pastes it in. LoopLab carries no
+          analytics.</p>
 
         </div>
 
